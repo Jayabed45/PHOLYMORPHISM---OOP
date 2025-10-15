@@ -1,0 +1,14 @@
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\bin\Debug\net6.0\PolymorphismDemo.exe
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\bin\Debug\net6.0\PolymorphismDemo.deps.json
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\bin\Debug\net6.0\PolymorphismDemo.runtimeconfig.json
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\bin\Debug\net6.0\PolymorphismDemo.dll
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\bin\Debug\net6.0\PolymorphismDemo.pdb
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\obj\Debug\net6.0\PolymorphismDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\obj\Debug\net6.0\PolymorphismDemo.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\obj\Debug\net6.0\PolymorphismDemo.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\obj\Debug\net6.0\PolymorphismDemo.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\obj\Debug\net6.0\PolymorphismDemo.dll
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\obj\Debug\net6.0\refint\PolymorphismDemo.dll
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\obj\Debug\net6.0\PolymorphismDemo.pdb
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\obj\Debug\net6.0\PolymorphismDemo.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\PHOLYMORPHISM - OOP\obj\Debug\net6.0\ref\PolymorphismDemo.dll
